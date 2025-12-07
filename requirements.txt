@@ -1,0 +1,16 @@
+# Core Libraries
+streamlit
+pandas
+numpy
+yfinance>=0.2.36
+scikit-learn
+matplotlib
+
+google-generativeai
+
+python-dotenv
+
+tensorflow
+tensorflow[and-cuda]
+
+plotly
